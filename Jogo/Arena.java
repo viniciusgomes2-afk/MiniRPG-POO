@@ -1,5 +1,8 @@
+package Jogo;
 import java.util.ArrayList;
 import java.util.Scanner;
+
+import personagens.Personagem;
 
 public class Arena {
     private ArrayList<Personagem> listaPersonagens = new ArrayList<Personagem>();

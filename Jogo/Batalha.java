@@ -1,4 +1,7 @@
+package Jogo;
 import java.util.Scanner;
+
+import personagens.Personagem;
 
 public class Batalha {
     private Personagem atacante;
