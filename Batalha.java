@@ -25,6 +25,8 @@ public class Batalha {
                     atacante.atacar(defensor);
                     if(!defensor.estaVivo()){ //Se o defensor nao estiver vivo
                         System.out.println(atacante.getNome() + " venceu!");
+                        defensor.setVida(defensor.getVidaMaxima());
+                        atacante.setVida(atacante.getVidaMaxima());
                     } else {
                         Personagem atacanteTemporario = atacante; // Vairavel para nao perder o valor de Atacante
                         atacante = defensor;

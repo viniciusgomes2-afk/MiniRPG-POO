@@ -23,8 +23,6 @@ public class Arena {
     }
 
     public Personagem buscarPorNome(String nome){
-        System.out.println("-----BUSCA POR NOME------");
-        System.out.println("Resultados: ");
          for(int i = 0; i < listaPersonagens.size(); i++){
             if(listaPersonagens.get(i).getNome().equalsIgnoreCase(nome)){ //Se o nome do indice for igual o nome de busca
                 return listaPersonagens.get(i);
