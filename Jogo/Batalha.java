@@ -30,8 +30,11 @@ public class Batalha {
                         System.out.println(atacante.getNome() + " venceu!");
                         defensor.setVida(defensor.getVidaMaxima());
                         atacante.setVida(atacante.getVidaMaxima());
+
+                        break;
+                        
                     } else {
-                        Personagem atacanteTemporario = atacante; // Vairavel para nao perder o valor de Atacante
+                        Personagem atacanteTemporario = atacante; // Variavel para nao perder o valor de Atacante
                         atacante = defensor;
                         defensor = atacanteTemporario;
                     }
