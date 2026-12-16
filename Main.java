@@ -1,8 +1,8 @@
 public class Main {
     public static void main(String[] args) {
-        Guerreiro P1 = new Guerreiro(20, "George", 120);
+        Guerreiro P1 = new Guerreiro("George", 100, 40, 20);
       
-        Arqueiro P2 = new Arqueiro("Link", 90, 50);
+        Arqueiro P2 = new Arqueiro("Link", 90, 35, 40);
 
         P2.atacar(P1);
     }

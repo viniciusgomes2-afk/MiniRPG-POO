@@ -1,16 +1,15 @@
 public class Guerreiro extends Personagem {
     private int armadura;
 
-    public Guerreiro(String nome, int vida, int armadura){
-        super(nome, vida);
+    public Guerreiro(String nome, int vida, int dano, int armadura){
+        super(nome, vida, vida);
         this.armadura = armadura;
     }
 
     @Override 
     public void atacar(Personagem alvo){
         System.out.println(getNome() + " usou Corte Duplo!");
-        int dano = 20;
-        alvo.receberDano(dano);
+        alvo.receberDano(getDano());
     }
 
     @Override 

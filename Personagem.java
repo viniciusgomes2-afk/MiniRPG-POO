@@ -1,15 +1,18 @@
 public abstract class Personagem {
     private String nome;
     private int vida;
+    private int dano;
 
 
-    public Personagem(String nome, int vida){
+    public Personagem(String nome, int vida, int dano){
         this.nome = nome;
         this.vida = vida;
+        this.dano = dano;
     }
 
     //Obrigo a todas as classes filhas de personagem terem um atacar exclusivo
     public abstract void atacar(Personagem alvo);
+    
     public void receberDano(int dano){
         vida -= dano;
         System.out.println(getNome() + " recebeu " + dano + " de dano.");
@@ -24,6 +27,10 @@ public abstract class Personagem {
 
     public String getNome(){
         return nome;
+    }
+
+    public int getDano(){
+        return dano;
     }
 
     @Override 
