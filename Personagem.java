@@ -44,6 +44,24 @@ public abstract class Personagem {
 
     @Override 
     public String toString(){
-        return "Nome: " + getNome() + "\n Vida: " +  vida;
+        return "Nome: " + getNome() + "\nVida: " +  vida;
     }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public void setVida(int vida) {
+        this.vida = vida;
+    }
+
+    public void setDano(int dano) {
+        this.dano = dano;
+    }
+
+    public void setVidaMaxima(int vidaMaxima) {
+        this.vidaMaxima = vidaMaxima;
+    }
+
+    
 }

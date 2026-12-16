@@ -17,5 +17,15 @@ public class Guerreiro extends Personagem {
         int danoReduzido = danoRecebido - (danoRecebido * armadura / 100); 
         super.receberDano(danoReduzido);
     }
+
+    public void setArmadura(int armadura) {
+        this.armadura = armadura;
+    }
+
+     @Override 
+    public String toString(){
+        return "Classe: Guerreiro\nNome: " + getNome() + "\nVida: " + getVida()  + "\nDano: " + getDano() + "\nArmadura: " + armadura;
+    }
+
 }
 

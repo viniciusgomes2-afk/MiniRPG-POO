@@ -17,4 +17,15 @@ public class Mago extends Personagem{
             alvo.receberDano(getDano()/2);
         }
     }
+
+    public void setMana(int mana) {
+        this.mana = mana;
+    }
+
+     @Override 
+    public String toString(){
+        return "Classe: Mago\nNome: " + getNome() + "\nVida: " + getVida() + "\nDano: " + getDano() +  "\nMana: " + mana;
+    }
+
+    
 }

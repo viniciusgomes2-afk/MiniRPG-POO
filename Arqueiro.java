@@ -20,4 +20,15 @@ public class Arqueiro extends Personagem {
             alvo.receberDano(getDano());
         }
     }
+
+     @Override 
+    public String toString(){
+        return "Classe: Arqueiro\nNome: " + getNome() + "\nVida: " + getVida()  + "\nDano: " + getDano() + "\nChance de crítico: " + chanceCritico;
+    }
+
+     public void setChanceCritico(int chanceCritico) {
+         this.chanceCritico = chanceCritico;
+     }
+
+    
 }
