@@ -12,10 +12,10 @@ public class Main {
         arena1.cadastrarPersonagem(P2);
         arena1.cadastrarPersonagem(P3);
 
-        arena1.listaPersonagens();
+        arena1.listarPersonagens();
 
         arena1.excluirPersonagem(0);
-        arena1.listaPersonagens();
+        arena1.listarPersonagens();
     }
     
 }
