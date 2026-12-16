@@ -1,7 +1,7 @@
 public class Guerreiro extends Personagem {
     private int armadura;
 
-    public Guerreiro(int armadura, String nome, int vida){
+    public Guerreiro(String nome, int vida, int armadura){
         super(nome, vida);
         this.armadura = armadura;
     }
@@ -17,7 +17,6 @@ public class Guerreiro extends Personagem {
     public void receberDano(int dano){
         int danoReduzido = dano - (dano * armadura / 100); 
         super.receberDano(danoReduzido);
-        System.out.println(getNome() + " recebeu " + danoReduzido + " de dano. \n");
     }
 }
 
