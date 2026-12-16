@@ -1,26 +1,24 @@
 import java.util.Scanner;
 
 public class Batalha {
-    private Personagem player1;
-    private Personagem player2;
     private Personagem atacante;
     private Personagem defensor;
 
     private Scanner sc = new Scanner(System.in);
 
-    public Batalha(Personagem player1, Personagem player2){
-        atacante = player1;
-        defensor = player2;
+    public Batalha(Personagem jogador1, Personagem jogador2){
+        atacante = jogador1;
+        defensor = jogador2;
     }
 
     public void executar() {
         int decisao = 0;
-
-        while (player1.estaVivo() && player2.estaVivo() && decisao != 2) { // Enquanto P1 e P2 estiverem vivos. ou
-                                                                           // difente de dois
+        int vidaInicial = atacante.getVida();  
+        while (atacante.estaVivo() && defensor.estaVivo() && decisao != 2) {// Enquanto P1 e P2 estiverem vivos. ou
+                                                            // difente de dois
             System.out.println("Turno do jogador " + atacante.getNome());
-            System.out.println(atacante.getVida() + " HP");
-            System.out.printf("O que deseja fazer? %n 1- Atacar%n 2- Fugir%n");
+            System.out.println(atacante.getVida() + "/" + vidaInicial + " HP");
+            System.out.printf("O que deseja fazer? %n1- Atacar%n2- Fugir%n");
             decisao = sc.nextInt();
 
             switch (decisao) {

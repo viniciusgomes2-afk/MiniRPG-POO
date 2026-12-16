@@ -15,7 +15,7 @@ public abstract class Personagem {
     
     public void receberDano(int danoRecebido){
         vida -= danoRecebido;
-        System.out.println(getNome() + " recebeu " + danoRecebido + " de dano.");
+        System.out.println(getNome() + " recebeu " + danoRecebido + " de dano!\n");
         if(vida < 0){ //Vida nao ficar negativa
             vida = 0;
         }

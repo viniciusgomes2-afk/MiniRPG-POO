@@ -6,7 +6,9 @@ public class Main {
 
         Batalha batalha = new Batalha(P1, P2);
 
-        batalha.executar(P1, P2);
+        batalha.executar();
+
+        
     }
     
 }

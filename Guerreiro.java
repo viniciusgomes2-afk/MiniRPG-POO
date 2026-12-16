@@ -8,7 +8,7 @@ public class Guerreiro extends Personagem {
 
     @Override 
     public void atacar(Personagem alvo){
-        System.out.println(getNome() + " usou Corte Duplo!");
+        System.out.println(getNome() + " usou: Corte Duplo!\n");
         alvo.receberDano(getDano());
     }
 
