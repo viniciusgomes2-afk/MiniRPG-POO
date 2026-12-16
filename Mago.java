@@ -1,7 +1,7 @@
 public class Mago extends Personagem{
     private int mana;
     
-    public Mago(String nome, int vida, int dano,  int mana){
+    public Mago(String nome, int vida, int dano, int mana){
         super(nome, vida, dano);
         this.mana = mana;
     }

@@ -2,12 +2,13 @@ public abstract class Personagem {
     private String nome;
     private int vida;
     private int dano;
-
+    private int vidaMaxima;
 
     public Personagem(String nome, int vida, int dano){
         this.nome = nome;
         this.vida = vida;
         this.dano = dano;
+        vidaMaxima = vida;
     }
 
     //Obrigo a todas as classes filhas de personagem terem um atacar exclusivo
@@ -15,7 +16,7 @@ public abstract class Personagem {
     
     public void receberDano(int danoRecebido){
         vida -= danoRecebido;
-        System.out.println(getNome() + " recebeu " + danoRecebido + " de dano!\n");
+        System.out.println(getNome() + " sofreu " + danoRecebido + " de dano!\n");
         if(vida < 0){ //Vida nao ficar negativa
             vida = 0;
         }
@@ -35,6 +36,10 @@ public abstract class Personagem {
 
     public int getVida(){
         return vida;
+    }
+
+    public int getVidaMaxima(){
+        return vidaMaxima;
     }
 
     @Override 

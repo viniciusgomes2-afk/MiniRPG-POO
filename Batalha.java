@@ -12,12 +12,11 @@ public class Batalha {
     }
 
     public void executar() {
-        int decisao = 0;
-        int vidaInicial = atacante.getVida();  
+        int decisao = 0;  
         while (atacante.estaVivo() && defensor.estaVivo() && decisao != 2) {// Enquanto P1 e P2 estiverem vivos. ou
                                                             // difente de dois
             System.out.println("Turno do jogador " + atacante.getNome());
-            System.out.println(atacante.getVida() + "/" + vidaInicial + " HP");
+            System.out.println(atacante.getVida() + "/" + atacante.getVidaMaxima() + " HP");
             System.out.printf("O que deseja fazer? %n1- Atacar%n2- Fugir%n");
             decisao = sc.nextInt();
 

@@ -13,7 +13,7 @@ public class Guerreiro extends Personagem {
     }
 
     @Override 
-    public void receberDano(int danoRecebido){
+   public void receberDano(int danoRecebido){
         int danoReduzido = danoRecebido - (danoRecebido * armadura / 100); 
         super.receberDano(danoReduzido);
     }
