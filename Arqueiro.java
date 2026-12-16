@@ -4,9 +4,9 @@ public class Arqueiro extends Personagem {
     private int chanceCritico;
     private Random sorteio = new Random();
 
-    public Arqueiro(String nome, int vida, int chanceCrítico){
+    public Arqueiro(String nome, int vida, int chanceCritico){
         super(nome, vida);
-        this.chanceCritico = chanceCrítico;
+        this.chanceCritico = chanceCritico;
     }
     
     @Override
