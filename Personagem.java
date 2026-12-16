@@ -33,6 +33,10 @@ public abstract class Personagem {
         return dano;
     }
 
+    public int getVida(){
+        return vida;
+    }
+
     @Override 
     public String toString(){
         return "Nome: " + getNome() + "\n Vida: " +  vida;

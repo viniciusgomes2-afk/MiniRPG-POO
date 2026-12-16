@@ -3,8 +3,7 @@ public class Main {
         Guerreiro P1 = new Guerreiro("George", 100, 40, 20);
       
         Arqueiro P2 = new Arqueiro("Link", 90, 35, 40);
-
-        P2.atacar(P1);
+        
     }
     
 }
