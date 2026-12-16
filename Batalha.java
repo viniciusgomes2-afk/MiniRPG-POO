@@ -9,11 +9,11 @@ public class Batalha {
     private Scanner sc = new Scanner(System.in);
 
     public Batalha(Personagem player1, Personagem player2){
-        this.player1 = atacante;
-        this.player2 = defensor;
+        atacante = player1;
+        defensor = player2;
     }
 
-    public void executar(Personagem player1, Personagem player2) {
+    public void executar() {
         int decisao = 0;
 
         while (player1.estaVivo() && player2.estaVivo() && decisao != 2) { // Enquanto P1 e P2 estiverem vivos. ou
