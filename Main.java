@@ -5,6 +5,8 @@ public class Main {
         Arqueiro P2 = new Arqueiro("Link", 90, 35, 40);
 
         Batalha batalha = new Batalha(P1, P2);
+
+        batalha.executar(P1, P2);
     }
     
 }
