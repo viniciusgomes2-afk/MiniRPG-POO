@@ -1,17 +1,22 @@
 import java.util.ArrayList;
 
 public class Arena {
-    private ArrayList<Personagem> listaPersonagems = new ArrayList<Personagem>();
+    private ArrayList<Personagem> listaPersonagens = new ArrayList<Personagem>();
 
     public void cadastrarPersonagem(Personagem personagem){
-        listaPersonagems.add(personagem);
+        listaPersonagens.add(personagem);
     }
 
-    public void listaPersonagems(){
+    public void listaPersonagens(){
         System.out.println("-----LISTA DE PERSONAGENS-----");
-        for(int i = 0; i < listaPersonagems.size(); i++){
-            System.out.println(i+1 + ". "+ listaPersonagems.get(i).getNome());
+        for(int i = 0; i < listaPersonagens.size(); i++){
+            System.out.println(i + ". "+ listaPersonagens.get(i).getNome());
         }
     }
-    
+
+    public void excluirPersonagem(int numeroId){
+        System.out.println("O personagem " + listaPersonagens.get(numeroId).getNome() + " foi removido.");
+        System.out.println("Consulte a lista de personagens para obter indices atualizados.");
+        listaPersonagens.remove(numeroId);
+    }
 }
