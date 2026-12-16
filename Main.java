@@ -4,11 +4,15 @@ public class Main {
       
         Arqueiro P2 = new Arqueiro("Link", 90, 35, 40);
 
-        Batalha batalha = new Batalha(P1, P2);
+        Mago P3 = new Mago("Gan", 60, 40, 100);
 
-        batalha.executar();
+        Arena arena1 = new Arena();
+        arena1.cadastrarPersonagem(P1);
+        arena1.cadastrarPersonagem(P2);
+        arena1.cadastrarPersonagem(P3);
 
-        
+        arena1.listaPersonagems();
+
     }
     
 }

@@ -11,7 +11,7 @@ public abstract class Personagem {
         vidaMaxima = vida;
     }
 
-    //Obrigo a todas as classes filhas de personagem terem um atacar exclusivo
+    //Obriga a todas as classes filhas de personagem terem um atacar exclusivo
     public abstract void atacar(Personagem alvo);
     
     public void receberDano(int danoRecebido){

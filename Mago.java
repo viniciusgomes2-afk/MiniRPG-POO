@@ -9,11 +9,11 @@ public class Mago extends Personagem{
     @Override
     public void atacar(Personagem alvo){
         if(mana >= 10){
-            System.out.println(getNome() + " usou Bola de fogo!");
+            System.out.println(getNome() + " usou: Bola de fogo!");
             alvo.receberDano(getDano());
             mana -= 10;
         } else {
-            System.out.println(getNome() + " usou Bola de fogo! (ataque enfraquecido)");
+            System.out.println(getNome() + " usou: Bola de fogo! (ataque enfraquecido)");
             alvo.receberDano(getDano()/2);
         }
     }

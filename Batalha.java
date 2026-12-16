@@ -26,9 +26,9 @@ public class Batalha {
                     if(!defensor.estaVivo()){ //Se o defensor nao estiver vivo
                         System.out.println(atacante.getNome() + " venceu!");
                     } else {
-                        Personagem AtacanteTemporario = atacante; // Vairavel para nao perder o valor de Atacante
+                        Personagem atacanteTemporario = atacante; // Vairavel para nao perder o valor de Atacante
                         atacante = defensor;
-                        defensor = AtacanteTemporario;
+                        defensor = atacanteTemporario;
                     }
                     break;
                 case 2:

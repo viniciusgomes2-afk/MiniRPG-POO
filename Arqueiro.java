@@ -11,7 +11,7 @@ public class Arqueiro extends Personagem {
     
     @Override
     public void atacar(Personagem alvo){
-        System.out.println(getNome() + " usou Disparo Preciso!");
+        System.out.println(getNome() + " usou: Disparo Preciso!");
         int numeroSorteado = sorteio.nextInt(1,101);
         if(numeroSorteado <= chanceCritico){
             System.out.println("Ataque Crítico!");
