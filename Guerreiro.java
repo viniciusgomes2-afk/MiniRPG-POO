@@ -2,7 +2,7 @@ public class Guerreiro extends Personagem {
     private int armadura;
 
     public Guerreiro(String nome, int vida, int dano, int armadura){
-        super(nome, vida, vida);
+        super(nome, vida, dano);
         this.armadura = armadura;
     }
 
@@ -13,8 +13,8 @@ public class Guerreiro extends Personagem {
     }
 
     @Override 
-    public void receberDano(int dano){
-        int danoReduzido = dano - (dano * armadura / 100); 
+    public void receberDano(int danoRecebido){
+        int danoReduzido = danoRecebido - (danoRecebido * armadura / 100); 
         super.receberDano(danoReduzido);
     }
 }

@@ -13,9 +13,9 @@ public abstract class Personagem {
     //Obrigo a todas as classes filhas de personagem terem um atacar exclusivo
     public abstract void atacar(Personagem alvo);
     
-    public void receberDano(int dano){
-        vida -= dano;
-        System.out.println(getNome() + " recebeu " + dano + " de dano.");
+    public void receberDano(int danoRecebido){
+        vida -= danoRecebido;
+        System.out.println(getNome() + " recebeu " + danoRecebido + " de dano.");
         if(vida < 0){ //Vida nao ficar negativa
             vida = 0;
         }
